@@ -1,0 +1,6 @@
+{
+  "name": "ISLAND LANKA TOURS",
+  "description": "Bespoke Luxury Travel Atelier in Sri Lanka — curated heritage immersions, wildlife safaris, misty highlands, and secluded coastal escapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
